@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Yes No Fun 😄</title>
+  <style>
+    body{
+      font-family:sans-serif;
+      text-align:center;
+      margin-top:100px;
+      background:#ffe6f0;
+    }
+    button{
+      font-size:20px;
+      padding:12px 25px;
+      margin:10px;
+      cursor:pointer;
+      border:none;
+      border-radius:10px;
+    }
+    .yes-button{background:#4CAF50;color:white;}
+    .no-button{background:#ff4d4d;color:white;}
+  </style>
+</head>
+<body>
+
+<h2>Do you love me? ❤️</h2>
+
+<button class="yes-button" onclick="yes()">Yes</button>
+<button class="no-button" onclick="no()">No</button>
+
+<script>
+let i=0;
+let m=[
+  "No mat dabao 😢",
+  "Soch lo 😭",
+  "Pakka No? 🥺",
+  "Dil toot jayega 💔",
+  "Last chance 😅"
+];
+
+function no(){
+  let n=document.querySelector('.no-button');
+  let y=document.querySelector('.yes-button');
+  n.innerText=m[i];
+  i=(i+1)%m.length;
+
+  let s=parseFloat(getComputedStyle(y).fontSize);
+  y.style.fontSize=(s*1.5)+'px';
+}
+
+function yes(){
+  alert("Yayyy ❤️ I knew it!");
+}
+</script>
+
+</body>
+</html>
